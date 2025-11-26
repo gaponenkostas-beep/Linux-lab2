@@ -1,0 +1,6 @@
+# ninja log v7
+3	102	7858894021147646	build.ninja	1fd6d967cc9faff8
+3	102	7858894021127681	C:/Users/Admin/Desktop/Linux/build/cmake_install.cmake	1fd6d967cc9faff8
+3	57	7858893898622903	CMakeFiles/calculator.dir/calculator.cpp.obj	1c392b3a280c421d
+1	345	7858893898612889	CMakeFiles/calculator.dir/main.cpp.obj	1ef0da663390dd52
+350	429	7858893902108299	calculator.exe	e800ac9e99607d0e
